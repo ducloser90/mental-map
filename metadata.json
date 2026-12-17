@@ -1,0 +1,6 @@
+{
+  "name": "Canopy — Interactive Mind Mapping Studio",
+  "description": "Hierarchical mind mapping workspace with independent branch expand/collapse, rich node notes, drag-and-drop reorganization, local IndexedDB persistence, and high-resolution SVG, 4K+ PNG, and vector PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
